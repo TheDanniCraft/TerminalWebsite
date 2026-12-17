@@ -11,7 +11,7 @@
 	"dependencies": {
 		"autoprefixer": "10.7.1",
 		"eslint": "10.17.0",
-		"eslint-config-next": "16.5.2",
+		"eslint-config-next": "16.5.3",
 		"next": "16.5.3",
 		"postcss": "8.5.35",
 		"react": "19.3.1",
