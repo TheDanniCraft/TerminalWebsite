@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://donate.thedannicraft.de/top/terminal-website/visit"><img src="https://donate.thedannicraft.de/readme/top.svg?project=terminal-website" alt="Sponsor of Terminal Website"></a>
+</p>
+
 # Terminal Portfolio Website by TheDanniCraft
 
 ![Terminal Portfolio Website by TheDanniCraft](https://cdn.thedannicraft.de/Terminal.png)
@@ -93,6 +97,10 @@ I was inspired by these people/projects. Without them I wouldn't even had the id
 | <img src="https://github.com/user-attachments/assets/673479c3-7383-4978-8454-edab1cf5f30d" width="64"> | [**Termius**](https://termius.com/) provides a secure, reliable, and collaborative SSH client. |
 |:----------------------------------------------------------------------------------------------------:|------------------------------------------------------------------------|
 
+
+<p align="center">
+  <a href="https://donate.thedannicraft.de/#sponsors"><img src="https://donate.thedannicraft.de/readme/wall.svg?who=sponsors" alt="Sponsors"></a>
+</p>
 
 ## Author
 
